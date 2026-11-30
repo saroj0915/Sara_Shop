@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--navbar-->
+    <nav>
+    <h1>My Shopping Website</h1>
+
+    <a href="Home">Home</a>
+    <a href="Products">Products</a>
+    <a href="Contact">Contact</a>
+    <a href="About US">About US</a>
+    <a href="Login.html">Login</a>
+    <a href="Register.html">Register</a>
+    </nav>
+
+    <!--Slider Area-->
+    <section class="slider">
+
+    <!-- Left Banner -->
+    <div class="banner">
+        <img src="image/banner.jpg" alt="Banner">
+    </div>
+
+    <!-- Right Product Slider -->
+    <div class="product-slider">
+
+        <div class="slide-product">
+            <img src="image/Prom dress.jpg" alt="Dress">
+            <h3>Prom dress</h3>
+            <p>Rs. 3000</p>
+        </div>
+
+        <div class="slide-product">
+            <img src="image/winter coat.jpg" alt="coat">
+            <h3>Winter Coat</h3>
+            <p>Rs. 8000</p>
+        </div>
+
+        <div class="slide-product">
+            <img src="image/Beautiful Anarkali Dress.jpg" alt="Anarkali">
+            <h3>Anarkali</h3>
+            <p>Rs. 6000</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!--Main Container-->
+    <main class="container">
+        <h2>Our products</h2>
+        <div class="products">
+
+        <div class="product">
+            <img src="image/winter coat.jpg" alt="winter coat">
+            <h3>Winter Coat</h3>
+            <p>Rs.8000</p>
+            <button>Add to Cart</button>
+        </div>
+
+         <div class="product">
+            <img src="image/Beautiful Anarkali Dress.jpg" alt="Anarkali">
+            <h3>Anarkali</h3>
+            <p>Rs.6000</p>
+            <button>Add to Cart</button>
+        </div>
+
+         <div class="product">
+            <img src="image/kurti.jpg" alt="kurti">
+            <h3>Kurti</h3>
+            <p>Rs.600</p>
+            <button>Add to Cart</button>
+        </div>
+
+         <div class="product">
+            <img src="image/Prom dress.jpg" alt="Prom Dress">
+            <h3>Prom Dress</h3>
+            <p>Rs.3000</p>
+            <button>Add to Cart</button> 
+        </div>
+        </div>
+    </main>
+     <!-- JavaScript for automatic product slider -->
+    <script>
+        let products = document.querySelectorAll(".slide-product");
+
+        let currentIndex = 0;
+
+        function showProduct() {
+
+            products.forEach(function(product) {
+                product.style.display = "none";
+            });
+
+            products[currentIndex].style.display = "block";
+
+            currentIndex++;
+
+            if (currentIndex >= products.length) {
+                currentIndex = 0;
+            }
+        }
+
+        showProduct();
+
+        setInterval(showProduct, 3000);
+    </script>
+</body>
+</html>
