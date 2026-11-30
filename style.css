@@ -1,0 +1,139 @@
+nav{
+    background-color: rgba(0, 0, 0, 0.659);
+    color: white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover{
+    color:orange;
+}
+
+/* Main Slider */
+.slider {
+    display: flex;
+    width: 100%;
+    height: 420px;
+    gap: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Left Banner */
+.banner {
+    width: 70%;
+    height: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Right Product Slider */
+.product-slider {
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Individual Product */
+.slide-product {
+    display: none;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.slide-product img {
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+}
+
+.slide-product h3 {
+    margin: 10px 0;
+}
+
+.slide-product p {
+    color: green;
+    font-weight: bold;
+    margin:5px;
+}
+
+.slider button{
+    background-color: rgba(0, 0, 0, 0.633);
+    color: white;
+    padding: 13px 30px;
+    border:none;
+    cursor:pointer;
+    border-radius: 5px;
+    display:block;
+    margin:20px auto 0;
+}
+.slider button:hover{
+    background-color:orange;
+}
+/* Product Section */
+.products {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-direction:row;
+}
+
+/* Individual Product */
+.product {
+    width: 50%;
+    padding: 15px;
+    text-align: center;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* Product Image */
+.product img {
+    width: 80%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Product Name */
+.product h3 {
+    margin: 12px 0;
+}
+
+/* Product Price */
+.product p {
+    color: green;
+    font-size: 18px;
+}
+
+/* Product Button */
+.product button {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.product button:hover{
+    background-color: orange;
+}

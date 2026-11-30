@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .register-container {
+            width: 350px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.511);
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(16, 7, 7, 0.958);
+        }
+
+        .register-container h1 {
+            margin-bottom: 10px;
+        }
+
+        .register-container label {
+            display: block;
+            text-align: left;
+            margin-top: 15px;
+        }
+
+        .register-container input[type="text"],
+        .register-container input[type="email"],
+        .register-container input[type="tel"],
+        .register-container input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            box-sizing: border-box;
+        }
+        
+        .terms {
+            text-align: left;
+            margin-top: 15px;
+        }
+
+        .terms label {
+            display: inline;
+        }
+
+        .register-container button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background-color: #222;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .register-container button:hover {
+            background-color: orange;
+        }
+
+        .register-container a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        .register-container a:hover {
+            color: orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="register-container">
+
+        <h1>Create Account</h1>
+        <p>Register to MyShop</p>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <label>Password</label>
+            <input type="password" placeholder="Create password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" required>
+
+            <div class="terms">
+                <label>
+                    <input type="checkbox" required>
+                    I agree to Terms and Conditions
+                </label>
+            </div>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
