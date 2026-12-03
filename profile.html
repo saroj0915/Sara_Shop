@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+
+    <style>
+
+/* General CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+
+nav {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Profile Dashboard */
+
+.profile-dashboard {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Sidebar */
+
+.profile-sidebar {
+    width: 260px;
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.profile-sidebar img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-sidebar h2 {
+    margin: 15px 0 5px;
+}
+
+.profile-sidebar p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.profile-sidebar hr {
+    margin-bottom: 15px;
+}
+
+.profile-sidebar a {
+    display: block;
+    text-align: left;
+    padding: 12px;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.profile-sidebar a:hover {
+    background-color: orange;
+    color: white;
+}
+
+/* Main Content */
+
+.profile-content {
+    flex: 1;
+}
+
+.profile-content h1 {
+    margin-bottom: 10px;
+}
+
+.profile-content > p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* Information Cards */
+
+.profile-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.profile-card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.profile-card p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Buttons */
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-dashboard {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        width: 100%;
+    }
+
+    .profile-content {
+        width: 100%;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <h1>My Shopping Website</h1>
+
+        <div>
+            <a href="home.html">Home</a>
+            <a href="home.html">Products</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Logout</a>
+        </div>
+    </nav>
+
+
+    <!-- Profile Dashboard -->
+
+    <div class="profile-dashboard">
+
+        <!-- Sidebar -->
+
+        <div class="profile-sidebar">
+
+            <img src="image/profile.jpg" alt="Profile Picture">
+
+            <h2>Your Name</h2>
+
+            <p>yourname@gmail.com</p>
+
+            <hr>
+
+            <a href="#personal">My Profile</a>
+            <a href="#orders">My Orders</a>
+            <a href="#wishlist">My Wishlist</a>
+            <a href="#cart">My Cart</a>
+            <a href="#address">My Addresses</a>
+            <a href="#settings">Settings</a>
+
+        </div>
+
+
+        <!-- Main Content -->
+
+        <div class="profile-content">
+
+            <h1>Welcome Back!</h1>
+
+            <p>Manage your shopping account here.</p>
+
+
+            <!-- Personal Information -->
+
+            <div class="profile-card" id="personal">
+
+                <h2>Personal Information</h2>
+
+                <p><b>Full Name:</b> Your Name</p>
+
+                <p><b>Email:</b> yourname@gmail.com</p>
+
+                <p><b>Phone:</b> 98XXXXXXXX</p>
+
+                <p><b>Gender:</b> Female</p>
+
+                <button>Edit Profile</button>
+
+            </div>
+
+
+            <!-- My Orders -->
+
+            <div class="profile-card" id="orders">
+
+                <h2>My Orders</h2>
+
+                <p>You have no recent orders.</p>
+
+                <button>View Orders</button>
+
+            </div>
+
+
+            <!-- Wishlist -->
+
+            <div class="profile-card" id="wishlist">
+
+                <h2>My Wishlist</h2>
+
+                <p>Your favourite products will appear here.</p>
+
+                <button>View Wishlist</button>
+
+            </div>
+
+
+            <!-- Cart -->
+
+            <div class="profile-card" id="cart">
+
+                <h2>My Cart</h2>
+
+                <p>Your shopping cart is currently empty.</p>
+
+                <button>View Cart</button>
+
+            </div>
+
+
+            <!-- Address -->
+
+            <div class="profile-card" id="address">
+
+                <h2>My Addresses</h2>
+
+                <p>Add your delivery address here.</p>
+
+                <button>Add Address</button>
+
+            </div>
+
+
+            <!-- Settings -->
+
+            <div class="profile-card" id="settings">
+
+                <h2>Account Settings</h2>
+
+                <p>Manage your account settings.</p>
+
+                <button>Change Password</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
